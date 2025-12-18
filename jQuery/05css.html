@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="02jaydeep.js"></script>
+    <style>
+        .xyz 
+        {
+            height: 100px;
+            width: 100px;
+            background: cornflowerblue;
+            font-size: 30px;
+            /* transition: 1s; */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="xyz">
+        HEllo
+    </div>
+    <button>CSS</button>
+
+    <script>
+
+        // $(selector).css("property","value") isko likhne ki style
+        // $('div').css("color","red")
+        // $('div').css("height","100")
+        // $('div').css("width","200px")
+        // $('div').css("background-color","lightblue")
+
+        // $('div').addClass('xyz') is method se class ko add kar sakte he
+
+        // $('div').removeClass('xyz') is se class ko remove kar sakate he
+
+        // $('div').addClass('xyz')
+
+
+        // $('div').removeClass('xyz')
+
+        // // $('div').toggleClass('xyz') is se class ko remove or add bhi kar sakate he
+
+        // $('div').css({color:"red",background:"lightblue"})
+
+        $('button').click(function(){
+            // $('div').css({"margin-left":200}) is me jaldise chala jata he
+            $('div').animate({"margin-left":200}) // is me dhime chalata he
+        })
+
+    </script>
+    
+</body>
+</html>

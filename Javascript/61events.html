@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+
+    <!-- Events ka upayog hamesah Function pe hi hota he -->
+    <body onscroll="ScrollEffect()"> <!-- scroll kare tabhi ye kam karta he -->
+
+        <h4 class="x" onclick="Click()">click</h4>
+        <!--  is ka upayog click karane par hota he-->
+        <h4 ondblclick="dblClick()">double click</h4>
+        <!--  is ka upayog dublecklick karane par hota he-->
+        <h4>move</h4>
+        <h4 onmouseenter="MouseEnter()" onmouseleave="MouseLeave()">enter -
+            leave</h4>
+
+        <!-- onmouseenter ko jab koi button ya kisi bhi teg ke pass arrow lejaye tab o kam karta he -->
+        <!-- onmouseleave ko jab koi button ya kisi bhi teg ke pass arrow sodate vakt o kam karta he -->
+
+        <h4>scroll ==> CHECK BODY TAG</h4>
+        <!-- scroll ka upayog hamesha body teg ke ander kam karta he-->
+        <h4>load</h4>
+        <h4>unload</h4>
+        <h4>resize</h4>
+
+        <!-- <input onkeypress="KeyPressTest()">  iska matalab ye he ki key ko dabane par kam karata he -->
+
+        <!-- <input onkeydown="KeyPressTest()">  iska matalab ye he ki key ko dabane par kam karata he press or down ak je se hi he -->
+
+        <!-- <input onkeyup="KeyPressTest()">  is ka matalb ye he ki jab key ko dabakar sode tab ye kam karta he -->
+
+        <!-- <input onblur="KeyPressTest()">  is ka matalab ye he ki kisi par ak bar click karne ke bad dusri jaga click kare ta o kam karata he -->
+
+        <input onfocus="KeyPressTest()">   <!-- on focus ka matalab o hota he ki input teg ke upar click karne par o kam karta he -->
+       
+        <h4 class="k">keypress</h4>
+        <h4>keydown</h4>
+        <h4>keyup</h4>
+
+        <h4>submit</h4>
+        <h4>blur</h4>
+        <h4>change</h4>
+        <h4>focus</h4>
+
+        <script>
+        h4_tag = document.querySelector('.x');
+        h41_tag = document.querySelector('.k');
+
+        function Click()
+        {
+            h4_tag.innerHTML ="CLICKED...!"
+        }
+
+
+        function dblClick()
+        {
+            h4_tag.innerHTML ="Double CLICKED...!"
+        }
+
+
+        function MouseEnter()
+        {
+            h4_tag.innerHTML ="Mouse Enter...!"
+        }
+
+        function MouseLeave()
+        {
+            h4_tag.innerHTML ="Mouse Leave...!"
+        }
+
+        function ScrollEffect()
+        {
+            h4_tag.innerHTML ="Scroll...!"
+        }
+
+        function KeyPressTest()
+        {
+            h41_tag.innerHTML ="Pressed..!"
+        }
+
+       
+    </script>
+
+    </body>
+</html>

@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+
+body *
+{
+    /* padding: 25px 45px; */
+}
+header 
+{
+    background: lightblue;
+    display: flex;
+    justify-content: space-between;
+   
+    font-size: 34px;
+}
+
+nav 
+{
+    background: lightgray;
+   
+   
+}
+nav ul 
+{
+    display: flex;
+    list-style: none;
+    ;
+    
+}
+
+nav ul li 
+{
+    margin-right: 20px;
+}
+
+
+section 
+{
+    background: lightblue;
+}
+.cards 
+{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.card 
+{
+    height: 200px;
+    width: 150px;
+    border: 3px solid;
+    
+}
+
+.card img 
+{
+    object-fit: contain;
+}
+
+
+footer 
+{
+    background: lightseagreen;
+}
+

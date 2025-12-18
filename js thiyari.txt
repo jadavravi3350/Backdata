@@ -1,0 +1,218 @@
+1. set value => is me sabse pahle tag ko id dena hota he;
+                badame ham use id ko get karvate he var name ke sath;
+
+                Demo = ( var name.innerHTML,value,alt = "jo bhi likhna he o" );
+                isko ham vlaue ko set karana bolte he.
+
+
+2. get value => is me sabse pahle tag ko id dena hota he;
+                badame ham use id ko get karvate he var name ke sath;
+
+                Demo = ( var name.innerHTML = var name.innerHTML );
+                is me ham value ko darect get karva lete he;
+
+
+3. js css => is me sabse pahle tag ko id dena hota he;
+                badame ham use id ko get karvate he var name ke sath;
+                demo = ( var name.style.property ="kuch bhi value dal sakate he" );
+                        font-size = des valeme ham des ko nikal dete he or des ke bad jo ata he usko capital karte he;
+                        isko sahi likhane ka tarika he = [fontSize,backgroundColor all of property];
+
+
+4. Operators =>     1. Assignment Op (=);
+
+                       x=12 
+                       y=10
+                        
+                    2. Arithmetic Op (+,-,*,/,%);
+
+                       x + y 
+                       22
+  
+                     = NaN(Full form :- Not an Number) x = 5; y = 2; z="hi" document.write(x+z) isme sirf + ka upayoh kar sakte he
+
+
+                    3. Relational / Conditional / Comparision (<,>,<=,>=,==,!=,===);
+
+                   
+                    4. Logical Op {
+
+                       && (Logical AND),
+
+                       T T => T 
+                       T F => F
+                       F T => F
+                       F F => F        
+        
+        
+                      || (Logical OR) ,
+        
+        
+                      T T => T 
+                      T F => T 
+                      F T => T
+                      F F => F
+        
+        
+                     ! Logical NOT
+
+                     ! Logical NOT ka matal true ko false kar deta he
+
+                     true  ==> ! true => false
+                     false ==> !False ==> true
+
+                     (1==1) ? 't' : 'f'
+        
+             };
+
+
+                  5. Ternary Op 
+
+                     (condition) ? "truepart"  : "falsepart";
+
+
+                  6. Increment/ Decrement 
+
+                     ++: inc (adds 1 value) (Unary op)
+
+                     --: dec (less 1 value)
+
+                         demo = x=12;
+
+                            x = 12
+                          --x = 11
+                          x++ = 11
+                          x-- = 12
+
+
+5. conditional => if  ==> for 1 condtion { jab 1 condition di hoti he tab ham iska upayog karate he }
+
+                 Syntax:
+
+                 if(condition)
+                 {
+                     ...code/statements;
+                 }
+
+
+                if else ==> for 2 condition { jab 2 condition di ho tab ham iska upayog karate he } 
+
+                Syntax:
+
+                if(condition)
+                {
+                      ...code/statements;
+                }
+
+                else 
+                {
+                ...code/statements;
+                }
+
+
+                if else if else (ladder) ==> more than 2 condition { 2 se jyada condition di ho tab ham iska upayog karate he }
+
+                Syntax:
+
+                if(condition)
+                {
+                 ...code/statements;
+                }
+
+                else if(condition)
+                {
+                ..code/statements
+                }
+                else 
+                {
+                ...code/statements;
+                }
+
+                nested if   ==> more than 2 condition { isko ham nesting bolate he }
+
+                   if()
+                   {
+                       if()
+                       {
+                           if()
+                           {
+
+                           }
+                           else 
+                           {
+                                if()
+                                {
+                                      if()
+                                      {
+
+                                      }
+                                 }
+                            }
+                        }
+                    }
+
+          
+
+
+               switch ==> when you have multiple choices and we need output as per entered choice
+
+    
+               demo =>     <script>
+        
+                                         x = 1
+                                         y = 2
+
+                                         ravi = "1"
+
+                                         switch(ravi) -> switch ke ander ham sab se phahe ham usme ham variyeble dalate he
+                                         {
+                                              case "1" : document.write(x+y) => case me ham variyeble ki value dalte he
+                                         }
+                            </script>
+
+
+
+6. Function => function ka matalab o hota he ki kisi bhi code ko bar bar reapit nahi karana ho to isko function bolate he
+
+               function ke 2 type:(1) simple
+                                  (2) function with parameter / arguments
+
+
+                  Syntax : Demo
+
+                  function functionName()
+                  {
+                      ...code/statement
+                  }
+                  functionName();//calling a function < is ko call kare tabhi o aa sakata he varna o so nahi ho sakata>
+
+
+                  ==> function with parameter 
+
+
+                 function functionName(para1,para2,...,paraN)
+                 {
+                      ...code/statement
+                 }
+                 functionName(val1,val2,...,valN);//calling a function
+
+
+
+
+github pass ==={ravijadav123}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
